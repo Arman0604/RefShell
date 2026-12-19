@@ -22,8 +22,6 @@ Local English interpretation is built in. Routine RefShell commands and supporte
 - [Infrastructure integrations](#infrastructure-integrations)
 - [Tech stack](#tech-stack)
 - [Architecture](#architecture)
-- [Privacy and limitations](#privacy-and-limitations)
-- [Documentation and development](#documentation-and-development)
 
 ## Why RefShell?
 
