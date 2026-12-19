@@ -1587,3 +1587,40 @@ Windows smoke test exited 0 using the local 1.2.0 wheel installed with
 existing dependencies and isolated REFSHELL_HOME. Verified version 1.2.0,
 RefShell Help, pin, show, inspect and list. The live PyPI page was inaccessible
 to the browser. No public download, upload or interactive session tested.
+
+### GitHub Actions — doctor terminal regression
+
+All six jobs in run 50482103972 failed at pytest. Reproduced the reported
+`test_terminal_and_plain_preference` failure on Windows with TERM=xterm-256color
+and NO_COLOR=1. Rich emitted ANSI bold even with colors disabled. Doctor now
+disables ANSI styling in that mode while keeping the diagnostics table.
+The regression test sets TERM explicitly. No CI checks were disabled.
+
+After the fix, `python -m pytest -q tests/test_cli.py --tb=short` passed 16 tests,
+Ruff check and format passed on both Python files, mypy passed 82 source files
+and git diff --check passed. Full runs launched before the edit are not
+post-fix verification. The development environment has optional SDKs, so the
+core-only smoke test's missing-package assertion failed there. Hosted matrix
+verification awaits a new push.
+
+### GitHub Actions — diagnostic paths and combined verification
+
+The supplied macOS log reported two failures, 434 passes and 78 skips. In
+addition to the doctor regression above, the diagnostic parser test assumed
+Windows drive paths were local on every OS. Added explicit PureWindowsPath
+and PurePosixPath cases and documented the existing rejection of foreign
+drive paths. No file access restrictions changed.
+
+On Windows, `python -m pytest -q tests/test_cli.py tests/test_locations.py
+--tb=short` exited 0 with 23 passed. Ruff check and format --check passed
+across the repository. Git diff --check passed with line-ending warnings.
+Earlier full runs started before the fixes completed with 514 passed and
+437 passed / 77 skipped (optional imports blocked), respectively. Native
+macOS, Linux and the hosted matrix still require a new CI run.
+
+### Local-only security document
+
+Removed the tracked security document from the index, source manifest and
+archive allowlist. Updated links. On Windows, git check-ignore matched the
+root rule, Test-Path returned True and git diff --check passed. No archives
+were rebuilt, published or removed.

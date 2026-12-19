@@ -1,18 +1,29 @@
 import json
 import shutil
 import sys
-from pathlib import Path
+from pathlib import Path, PurePosixPath, PureWindowsPath
 from unittest.mock import Mock
+
+import pytest
 
 from refshell import cli
 from refshell.adapters import launch
 from refshell.console import Output
+from refshell.core import locations
 from refshell.core.locations import Candidate, parse
+
+
+@pytest.mark.parametrize(
+    ("path_type", "error"), [(PureWindowsPath, None), (PurePosixPath, "unsupported")]
+)
+def test_windows_diagnostic_path(monkeypatch, path_type, error):
+    monkeypatch.setattr(locations, "Path", path_type)
+    text = "\x1b[31mC:\\path with spaces\\a.cpp:5\x1b[0m\r\n"
+    assert list(parse(text, failed=True)) == [Candidate(r"C:\path with spaces\a.cpp", 5, 1, error)]
 
 
 def test_formats_and_ambiguity():
     text = (
-        "\x1b[31mC:\\path with spaces\\a.cpp:5\x1b[0m\r\n"
         "/var/my code/example.py:4:2: error: syntax\r\n"
         "tests/test_case.py:12: in test_case\n"
         'File "main.py", line 7, in main\n'
@@ -22,7 +33,6 @@ def test_formats_and_ambiguity():
         "file.py:10: warning: note\n"
     )
     assert list(parse(text, failed=True)) == [
-        Candidate(r"C:\path with spaces\a.cpp", 5, 1),
         Candidate("/var/my code/example.py", 4, 2),
         Candidate("tests/test_case.py", 12, 1),
         Candidate("main.py", 7, 1),

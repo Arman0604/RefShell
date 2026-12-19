@@ -112,6 +112,7 @@ def test_internal_failure(invoke, monkeypatch):
 
 def test_terminal_and_plain_preference(invoke, monkeypatch, isolated_home):
     monkeypatch.setattr(sys.stdout, "isatty", lambda: True)
+    monkeypatch.setenv("TERM", "xterm-256color")
     monkeypatch.setenv("NO_COLOR", "1")
     assert "RefShell diagnostics" in invoke("doctor").out
     isolated_home.mkdir()

@@ -50,5 +50,4 @@ weights. A port match alone proves no dependency. The timeline combines
 reachable Git commits, saved executions and recorded tracker events.
 Local calendar windows convert to UTC. Coverage gaps remain visible.
 
-See [command contracts](commands.md), [prompt behavior](shell.md) and
-[security and privacy](../SECURITY.md).
+See [command contracts](commands.md) and [prompt behavior](shell.md).

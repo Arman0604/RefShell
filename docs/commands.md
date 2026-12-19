@@ -279,6 +279,10 @@ or Jest stack frames. For successful commands it requires an explicit
 error marker. It keeps the first occurrence of each canonical path, line
 and column. Coordinates start at 1. An omitted column defaults to 1.
 
+Windows drive paths such as `C:\src\main.py:7` are supported on Windows.
+On macOS and Linux, RefShell reports them as `unsupported` to avoid opening
+an unrelated file relative to the captured directory.
+
 Only existing regular files can be saved. RefShell reports missing files,
 ambiguous locations and invalid positions. It does not search for files
 with similar names, map generated files to sources, or create missing files.

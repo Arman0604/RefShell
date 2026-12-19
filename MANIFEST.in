@@ -7,7 +7,7 @@ include examples/graph_demo/*.yaml examples/graph_demo/*.js examples/graph_demo/
 include examples/merge_demo/*.yaml examples/merge_demo/*.json examples/merge_demo/*.cjs
 include docs/development.md
 include docs/commands.md
-include CHANGELOG.md CONTRIBUTING.md SECURITY.md
+include CHANGELOG.md CONTRIBUTING.md
 include docs/architecture.md docs/release.md docs/demo.gif
 include examples/demo-project/*.py examples/demo-project/*.md
 include examples/demo-project/source/*.py examples/demo-project/source/*.yaml

@@ -31,7 +31,6 @@ COMMON = {
     "setup.cfg",
     "MANIFEST.in",
     "README.md",
-    "SECURITY.md",
     "CONTRIBUTING.md",
     "CHANGELOG.md",
     "constraints-dev.txt",

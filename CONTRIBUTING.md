@@ -22,4 +22,4 @@ network calls, shell parsing or platform assumptions with the maintainer.
 
 In a change request describe the user-visible change, tests run and
 platforms skipped. Never upload a package as part of a pull request.
-See [security reporting](SECURITY.md) and [release checks](docs/release.md).
+See [release checks](docs/release.md).

@@ -51,7 +51,7 @@ passed. The full informational scan still reports 30 low findings covering
 or command literals. The command runner passes argument arrays without
 a shell. Assertions narrow internal types and invariants. They do not
 stand in for approval. Local data, tools and external processes still
-need protection. Review [the security policy](../SECURITY.md).
+need protection.
 
 ## Performance baseline
 

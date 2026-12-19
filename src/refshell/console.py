@@ -1,6 +1,7 @@
 """Terminal rendering and the versioned JSON envelope."""
 
 import json
+import os
 import sys
 import time
 from collections import Counter
@@ -1543,7 +1544,13 @@ class Output:
             for check in report.checks:
                 print(f"{check.name:<16} {check.status:<10} {check.detail}")
         else:
-            screen = Console(markup=False, highlight=False, emoji=False)
+            # Rich's no_color alone still emits ANSI for bold and dim text.
+            screen = Console(
+                markup=False,
+                highlight=False,
+                emoji=False,
+                color_system=None if os.getenv("NO_COLOR") else "auto",
+            )
             result_view.heading(screen, "RefShell diagnostics")
             result_view.table(
                 screen,
