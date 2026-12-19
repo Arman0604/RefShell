@@ -1,0 +1,137 @@
+<svg class="rich-terminal" viewBox="0 0 1287 611.1999999999999" xmlns="http://www.w3.org/2000/svg">
+    <!-- Generated with Rich https://www.textualize.io -->
+    <style>
+
+    
+    
+
+    .sample-kubernetes-matrix {
+        font-family: Consolas, 'DejaVu Sans Mono', monospace;
+        font-size: 20px;
+        line-height: 24.4px;
+        font-variant-east-asian: full-width;
+    }
+
+    .sample-kubernetes-title {
+        font-size: 18px;
+        font-weight: bold;
+        font-family: arial;
+    }
+
+    .sample-kubernetes-r1 { fill: #ff52cd;font-weight: bold }
+.sample-kubernetes-r2 { fill: #c5c8c6 }
+.sample-kubernetes-r3 { fill: #49abff;font-weight: bold }
+.sample-kubernetes-r4 { fill: #c5c8c6;font-weight: bold }
+.sample-kubernetes-r5 { fill: #5085a8 }
+.sample-kubernetes-r6 { fill: #bde5ff;font-weight: bold }
+    </style>
+
+    <defs>
+    <clipPath id="sample-kubernetes-clip-terminal">
+      <rect x="0" y="0" width="1267.8" height="560.1999999999999" />
+    </clipPath>
+    <clipPath id="sample-kubernetes-line-0">
+    <rect x="0" y="1.5" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="sample-kubernetes-line-1">
+    <rect x="0" y="25.9" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="sample-kubernetes-line-2">
+    <rect x="0" y="50.3" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="sample-kubernetes-line-3">
+    <rect x="0" y="74.7" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="sample-kubernetes-line-4">
+    <rect x="0" y="99.1" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="sample-kubernetes-line-5">
+    <rect x="0" y="123.5" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="sample-kubernetes-line-6">
+    <rect x="0" y="147.9" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="sample-kubernetes-line-7">
+    <rect x="0" y="172.3" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="sample-kubernetes-line-8">
+    <rect x="0" y="196.7" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="sample-kubernetes-line-9">
+    <rect x="0" y="221.1" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="sample-kubernetes-line-10">
+    <rect x="0" y="245.5" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="sample-kubernetes-line-11">
+    <rect x="0" y="269.9" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="sample-kubernetes-line-12">
+    <rect x="0" y="294.3" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="sample-kubernetes-line-13">
+    <rect x="0" y="318.7" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="sample-kubernetes-line-14">
+    <rect x="0" y="343.1" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="sample-kubernetes-line-15">
+    <rect x="0" y="367.5" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="sample-kubernetes-line-16">
+    <rect x="0" y="391.9" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="sample-kubernetes-line-17">
+    <rect x="0" y="416.3" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="sample-kubernetes-line-18">
+    <rect x="0" y="440.7" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="sample-kubernetes-line-19">
+    <rect x="0" y="465.1" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="sample-kubernetes-line-20">
+    <rect x="0" y="489.5" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="sample-kubernetes-line-21">
+    <rect x="0" y="513.9" width="1268.8" height="24.65"/>
+            </clipPath>
+    </defs>
+
+    <rect fill="#292929" stroke="rgba(255,255,255,0.35)" stroke-width="1" x="1" y="1" width="1285" height="609.2" rx="8"/><text class="sample-kubernetes-title" fill="#c5c8c6" text-anchor="middle" x="642" y="27">RefShell&#160;&#160;&#160;/&#160;&#160;&#160;Kubernetes&#160;&#160;&#160;/&#160;&#160;&#160;Sample&#160;data</text>
+            <g transform="translate(26,22)">
+            <circle cx="0" cy="0" r="7" fill="#ff5f57"/>
+            <circle cx="22" cy="0" r="7" fill="#febc2e"/>
+            <circle cx="44" cy="0" r="7" fill="#28c840"/>
+            </g>
+        
+    <g transform="translate(9, 41)" clip-path="url(#sample-kubernetes-clip-terminal)">
+    <rect fill="#126044" x="24.4" y="99.1" width="109.8" height="24.65" shape-rendering="crispEdges"/><rect fill="#805211" x="195.2" y="99.1" width="109.8" height="24.65" shape-rendering="crispEdges"/><rect fill="#1c354e" x="12.2" y="172.3" width="12.2" height="24.65" shape-rendering="crispEdges"/><rect fill="#1c354e" x="24.4" y="172.3" width="12.2" height="24.65" shape-rendering="crispEdges"/><rect fill="#1c354e" x="36.6" y="172.3" width="12.2" height="24.65" shape-rendering="crispEdges"/><rect fill="#1c354e" x="61" y="172.3" width="12.2" height="24.65" shape-rendering="crispEdges"/><rect fill="#1c354e" x="73.2" y="172.3" width="317.2" height="24.65" shape-rendering="crispEdges"/><rect fill="#1c354e" x="390.4" y="172.3" width="12.2" height="24.65" shape-rendering="crispEdges"/><rect fill="#1c354e" x="414.8" y="172.3" width="12.2" height="24.65" shape-rendering="crispEdges"/><rect fill="#1c354e" x="427" y="172.3" width="524.6" height="24.65" shape-rendering="crispEdges"/><rect fill="#1c354e" x="951.6" y="172.3" width="12.2" height="24.65" shape-rendering="crispEdges"/><rect fill="#1c354e" x="976" y="172.3" width="12.2" height="24.65" shape-rendering="crispEdges"/><rect fill="#1c354e" x="988.2" y="172.3" width="109.8" height="24.65" shape-rendering="crispEdges"/><rect fill="#1c354e" x="1098" y="172.3" width="12.2" height="24.65" shape-rendering="crispEdges"/><rect fill="#1c354e" x="1122.4" y="172.3" width="12.2" height="24.65" shape-rendering="crispEdges"/><rect fill="#1c354e" x="1134.6" y="172.3" width="109.8" height="24.65" shape-rendering="crispEdges"/><rect fill="#1c354e" x="1244.4" y="172.3" width="12.2" height="24.65" shape-rendering="crispEdges"/><rect fill="#126044" x="988.2" y="221.1" width="109.8" height="24.65" shape-rendering="crispEdges"/><rect fill="#126044" x="1134.6" y="221.1" width="109.8" height="24.65" shape-rendering="crispEdges"/><rect fill="#126044" x="988.2" y="318.7" width="109.8" height="24.65" shape-rendering="crispEdges"/><rect fill="#943648" x="1134.6" y="318.7" width="109.8" height="24.65" shape-rendering="crispEdges"/><rect fill="#805211" x="988.2" y="416.3" width="109.8" height="24.65" shape-rendering="crispEdges"/><rect fill="#25415e" x="1134.6" y="416.3" width="109.8" height="24.65" shape-rendering="crispEdges"/>
+    <g class="sample-kubernetes-matrix">
+    <text class="sample-kubernetes-r1" x="0" y="20" textLength="512.4" clip-path="url(#sample-kubernetes-line-0)">ref&gt;&#160;ref&#160;select&#160;--type&#160;pod&#160;--namespace&#160;dev</text><text class="sample-kubernetes-r2" x="1268.8" y="20" textLength="12.2" clip-path="url(#sample-kubernetes-line-0)">
+</text><text class="sample-kubernetes-r2" x="1268.8" y="44.4" textLength="12.2" clip-path="url(#sample-kubernetes-line-1)">
+</text><text class="sample-kubernetes-r3" x="0" y="68.8" textLength="1268.8" clip-path="url(#sample-kubernetes-line-2)">╭──────────────────────────────────────────────────────────────────────────────────────────────────────╮</text><text class="sample-kubernetes-r2" x="1268.8" y="68.8" textLength="12.2" clip-path="url(#sample-kubernetes-line-2)">
+</text><text class="sample-kubernetes-r3" x="0" y="93.2" textLength="12.2" clip-path="url(#sample-kubernetes-line-3)">│</text><text class="sample-kubernetes-r3" x="24.4" y="93.2" textLength="183" clip-path="url(#sample-kubernetes-line-3)">Kubernetes&#160;pods</text><text class="sample-kubernetes-r4" x="207.4" y="93.2" textLength="134.2" clip-path="url(#sample-kubernetes-line-3)">&#160;&#160;&#160;&#160;3&#160;total</text><text class="sample-kubernetes-r3" x="1256.6" y="93.2" textLength="12.2" clip-path="url(#sample-kubernetes-line-3)">│</text><text class="sample-kubernetes-r2" x="1268.8" y="93.2" textLength="12.2" clip-path="url(#sample-kubernetes-line-3)">
+</text><text class="sample-kubernetes-r3" x="0" y="117.6" textLength="12.2" clip-path="url(#sample-kubernetes-line-4)">│</text><text class="sample-kubernetes-r4" x="24.4" y="117.6" textLength="109.8" clip-path="url(#sample-kubernetes-line-4)">&#160;Running&#160;</text><text class="sample-kubernetes-r2" x="134.2" y="117.6" textLength="61" clip-path="url(#sample-kubernetes-line-4)">&#160;2&#160;&#160;&#160;</text><text class="sample-kubernetes-r4" x="195.2" y="117.6" textLength="109.8" clip-path="url(#sample-kubernetes-line-4)">&#160;Pending&#160;</text><text class="sample-kubernetes-r2" x="305" y="117.6" textLength="61" clip-path="url(#sample-kubernetes-line-4)">&#160;1&#160;&#160;&#160;</text><text class="sample-kubernetes-r3" x="1256.6" y="117.6" textLength="12.2" clip-path="url(#sample-kubernetes-line-4)">│</text><text class="sample-kubernetes-r2" x="1268.8" y="117.6" textLength="12.2" clip-path="url(#sample-kubernetes-line-4)">
+</text><text class="sample-kubernetes-r3" x="0" y="142" textLength="1268.8" clip-path="url(#sample-kubernetes-line-5)">╰──────────────────────────────────────────────────────────────────────────────────────────────────────╯</text><text class="sample-kubernetes-r2" x="1268.8" y="142" textLength="12.2" clip-path="url(#sample-kubernetes-line-5)">
+</text><text class="sample-kubernetes-r5" x="0" y="166.4" textLength="1268.8" clip-path="url(#sample-kubernetes-line-6)">╭───┬────────────────────────────┬─────────────────────────────────────────────┬───────────┬───────────╮</text><text class="sample-kubernetes-r2" x="1268.8" y="166.4" textLength="12.2" clip-path="url(#sample-kubernetes-line-6)">
+</text><text class="sample-kubernetes-r5" x="0" y="190.8" textLength="12.2" clip-path="url(#sample-kubernetes-line-7)">│</text><text class="sample-kubernetes-r6" x="24.4" y="190.8" textLength="12.2" clip-path="url(#sample-kubernetes-line-7)">#</text><text class="sample-kubernetes-r5" x="48.8" y="190.8" textLength="12.2" clip-path="url(#sample-kubernetes-line-7)">│</text><text class="sample-kubernetes-r6" x="73.2" y="190.8" textLength="317.2" clip-path="url(#sample-kubernetes-line-7)">Resource&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="sample-kubernetes-r5" x="402.6" y="190.8" textLength="12.2" clip-path="url(#sample-kubernetes-line-7)">│</text><text class="sample-kubernetes-r6" x="427" y="190.8" textLength="524.6" clip-path="url(#sample-kubernetes-line-7)">Details&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="sample-kubernetes-r5" x="963.8" y="190.8" textLength="12.2" clip-path="url(#sample-kubernetes-line-7)">│</text><text class="sample-kubernetes-r6" x="988.2" y="190.8" textLength="109.8" clip-path="url(#sample-kubernetes-line-7)">Status&#160;&#160;&#160;</text><text class="sample-kubernetes-r5" x="1110.2" y="190.8" textLength="12.2" clip-path="url(#sample-kubernetes-line-7)">│</text><text class="sample-kubernetes-r6" x="1134.6" y="190.8" textLength="109.8" clip-path="url(#sample-kubernetes-line-7)">Ready&#160;&#160;&#160;&#160;</text><text class="sample-kubernetes-r5" x="1256.6" y="190.8" textLength="12.2" clip-path="url(#sample-kubernetes-line-7)">│</text><text class="sample-kubernetes-r2" x="1268.8" y="190.8" textLength="12.2" clip-path="url(#sample-kubernetes-line-7)">
+</text><text class="sample-kubernetes-r5" x="0" y="215.2" textLength="1268.8" clip-path="url(#sample-kubernetes-line-8)">├───┼────────────────────────────┼─────────────────────────────────────────────┼───────────┼───────────┤</text><text class="sample-kubernetes-r2" x="1268.8" y="215.2" textLength="12.2" clip-path="url(#sample-kubernetes-line-8)">
+</text><text class="sample-kubernetes-r5" x="0" y="239.6" textLength="12.2" clip-path="url(#sample-kubernetes-line-9)">│</text><text class="sample-kubernetes-r3" x="24.4" y="239.6" textLength="12.2" clip-path="url(#sample-kubernetes-line-9)">0</text><text class="sample-kubernetes-r5" x="48.8" y="239.6" textLength="12.2" clip-path="url(#sample-kubernetes-line-9)">│</text><text class="sample-kubernetes-r4" x="73.2" y="239.6" textLength="317.2" clip-path="url(#sample-kubernetes-line-9)">web-7b596c6f85-jr2nx&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="sample-kubernetes-r5" x="402.6" y="239.6" textLength="12.2" clip-path="url(#sample-kubernetes-line-9)">│</text><text class="sample-kubernetes-r3" x="427" y="239.6" textLength="109.8" clip-path="url(#sample-kubernetes-line-9)">Context&#160;&#160;</text><text class="sample-kubernetes-r2" x="536.8" y="239.6" textLength="146.4" clip-path="url(#sample-kubernetes-line-9)">demo-cluster</text><text class="sample-kubernetes-r5" x="963.8" y="239.6" textLength="12.2" clip-path="url(#sample-kubernetes-line-9)">│</text><text class="sample-kubernetes-r4" x="988.2" y="239.6" textLength="109.8" clip-path="url(#sample-kubernetes-line-9)">&#160;Running&#160;</text><text class="sample-kubernetes-r5" x="1110.2" y="239.6" textLength="12.2" clip-path="url(#sample-kubernetes-line-9)">│</text><text class="sample-kubernetes-r4" x="1134.6" y="239.6" textLength="109.8" clip-path="url(#sample-kubernetes-line-9)">&#160;true&#160;&#160;&#160;&#160;</text><text class="sample-kubernetes-r5" x="1256.6" y="239.6" textLength="12.2" clip-path="url(#sample-kubernetes-line-9)">│</text><text class="sample-kubernetes-r2" x="1268.8" y="239.6" textLength="12.2" clip-path="url(#sample-kubernetes-line-9)">
+</text><text class="sample-kubernetes-r5" x="0" y="264" textLength="12.2" clip-path="url(#sample-kubernetes-line-10)">│</text><text class="sample-kubernetes-r5" x="48.8" y="264" textLength="12.2" clip-path="url(#sample-kubernetes-line-10)">│</text><text class="sample-kubernetes-r5" x="402.6" y="264" textLength="12.2" clip-path="url(#sample-kubernetes-line-10)">│</text><text class="sample-kubernetes-r3" x="427" y="264" textLength="134.2" clip-path="url(#sample-kubernetes-line-10)">Namespace&#160;&#160;</text><text class="sample-kubernetes-r2" x="561.2" y="264" textLength="36.6" clip-path="url(#sample-kubernetes-line-10)">dev</text><text class="sample-kubernetes-r5" x="963.8" y="264" textLength="12.2" clip-path="url(#sample-kubernetes-line-10)">│</text><text class="sample-kubernetes-r5" x="1110.2" y="264" textLength="12.2" clip-path="url(#sample-kubernetes-line-10)">│</text><text class="sample-kubernetes-r5" x="1256.6" y="264" textLength="12.2" clip-path="url(#sample-kubernetes-line-10)">│</text><text class="sample-kubernetes-r2" x="1268.8" y="264" textLength="12.2" clip-path="url(#sample-kubernetes-line-10)">
+</text><text class="sample-kubernetes-r5" x="0" y="288.4" textLength="12.2" clip-path="url(#sample-kubernetes-line-11)">│</text><text class="sample-kubernetes-r5" x="48.8" y="288.4" textLength="12.2" clip-path="url(#sample-kubernetes-line-11)">│</text><text class="sample-kubernetes-r5" x="402.6" y="288.4" textLength="12.2" clip-path="url(#sample-kubernetes-line-11)">│</text><text class="sample-kubernetes-r3" x="427" y="288.4" textLength="97.6" clip-path="url(#sample-kubernetes-line-11)">Images&#160;&#160;</text><text class="sample-kubernetes-r2" x="524.6" y="288.4" textLength="122" clip-path="url(#sample-kubernetes-line-11)">nginx:1.27</text><text class="sample-kubernetes-r5" x="963.8" y="288.4" textLength="12.2" clip-path="url(#sample-kubernetes-line-11)">│</text><text class="sample-kubernetes-r5" x="1110.2" y="288.4" textLength="12.2" clip-path="url(#sample-kubernetes-line-11)">│</text><text class="sample-kubernetes-r5" x="1256.6" y="288.4" textLength="12.2" clip-path="url(#sample-kubernetes-line-11)">│</text><text class="sample-kubernetes-r2" x="1268.8" y="288.4" textLength="12.2" clip-path="url(#sample-kubernetes-line-11)">
+</text><text class="sample-kubernetes-r5" x="0" y="312.8" textLength="1268.8" clip-path="url(#sample-kubernetes-line-12)">├───┼────────────────────────────┼─────────────────────────────────────────────┼───────────┼───────────┤</text><text class="sample-kubernetes-r2" x="1268.8" y="312.8" textLength="12.2" clip-path="url(#sample-kubernetes-line-12)">
+</text><text class="sample-kubernetes-r5" x="0" y="337.2" textLength="12.2" clip-path="url(#sample-kubernetes-line-13)">│</text><text class="sample-kubernetes-r3" x="24.4" y="337.2" textLength="12.2" clip-path="url(#sample-kubernetes-line-13)">1</text><text class="sample-kubernetes-r5" x="48.8" y="337.2" textLength="12.2" clip-path="url(#sample-kubernetes-line-13)">│</text><text class="sample-kubernetes-r4" x="73.2" y="337.2" textLength="317.2" clip-path="url(#sample-kubernetes-line-13)">api-58fc64d78c-mhp6t&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="sample-kubernetes-r5" x="402.6" y="337.2" textLength="12.2" clip-path="url(#sample-kubernetes-line-13)">│</text><text class="sample-kubernetes-r3" x="427" y="337.2" textLength="109.8" clip-path="url(#sample-kubernetes-line-13)">Context&#160;&#160;</text><text class="sample-kubernetes-r2" x="536.8" y="337.2" textLength="146.4" clip-path="url(#sample-kubernetes-line-13)">demo-cluster</text><text class="sample-kubernetes-r5" x="963.8" y="337.2" textLength="12.2" clip-path="url(#sample-kubernetes-line-13)">│</text><text class="sample-kubernetes-r4" x="988.2" y="337.2" textLength="109.8" clip-path="url(#sample-kubernetes-line-13)">&#160;Running&#160;</text><text class="sample-kubernetes-r5" x="1110.2" y="337.2" textLength="12.2" clip-path="url(#sample-kubernetes-line-13)">│</text><text class="sample-kubernetes-r4" x="1134.6" y="337.2" textLength="109.8" clip-path="url(#sample-kubernetes-line-13)">&#160;false&#160;&#160;&#160;</text><text class="sample-kubernetes-r5" x="1256.6" y="337.2" textLength="12.2" clip-path="url(#sample-kubernetes-line-13)">│</text><text class="sample-kubernetes-r2" x="1268.8" y="337.2" textLength="12.2" clip-path="url(#sample-kubernetes-line-13)">
+</text><text class="sample-kubernetes-r5" x="0" y="361.6" textLength="12.2" clip-path="url(#sample-kubernetes-line-14)">│</text><text class="sample-kubernetes-r5" x="48.8" y="361.6" textLength="12.2" clip-path="url(#sample-kubernetes-line-14)">│</text><text class="sample-kubernetes-r5" x="402.6" y="361.6" textLength="12.2" clip-path="url(#sample-kubernetes-line-14)">│</text><text class="sample-kubernetes-r3" x="427" y="361.6" textLength="134.2" clip-path="url(#sample-kubernetes-line-14)">Namespace&#160;&#160;</text><text class="sample-kubernetes-r2" x="561.2" y="361.6" textLength="36.6" clip-path="url(#sample-kubernetes-line-14)">dev</text><text class="sample-kubernetes-r5" x="963.8" y="361.6" textLength="12.2" clip-path="url(#sample-kubernetes-line-14)">│</text><text class="sample-kubernetes-r5" x="1110.2" y="361.6" textLength="12.2" clip-path="url(#sample-kubernetes-line-14)">│</text><text class="sample-kubernetes-r5" x="1256.6" y="361.6" textLength="12.2" clip-path="url(#sample-kubernetes-line-14)">│</text><text class="sample-kubernetes-r2" x="1268.8" y="361.6" textLength="12.2" clip-path="url(#sample-kubernetes-line-14)">
+</text><text class="sample-kubernetes-r5" x="0" y="386" textLength="12.2" clip-path="url(#sample-kubernetes-line-15)">│</text><text class="sample-kubernetes-r5" x="48.8" y="386" textLength="12.2" clip-path="url(#sample-kubernetes-line-15)">│</text><text class="sample-kubernetes-r5" x="402.6" y="386" textLength="12.2" clip-path="url(#sample-kubernetes-line-15)">│</text><text class="sample-kubernetes-r3" x="427" y="386" textLength="97.6" clip-path="url(#sample-kubernetes-line-15)">Images&#160;&#160;</text><text class="sample-kubernetes-r2" x="524.6" y="386" textLength="85.4" clip-path="url(#sample-kubernetes-line-15)">api:2.1</text><text class="sample-kubernetes-r5" x="963.8" y="386" textLength="12.2" clip-path="url(#sample-kubernetes-line-15)">│</text><text class="sample-kubernetes-r5" x="1110.2" y="386" textLength="12.2" clip-path="url(#sample-kubernetes-line-15)">│</text><text class="sample-kubernetes-r5" x="1256.6" y="386" textLength="12.2" clip-path="url(#sample-kubernetes-line-15)">│</text><text class="sample-kubernetes-r2" x="1268.8" y="386" textLength="12.2" clip-path="url(#sample-kubernetes-line-15)">
+</text><text class="sample-kubernetes-r5" x="0" y="410.4" textLength="1268.8" clip-path="url(#sample-kubernetes-line-16)">├───┼────────────────────────────┼─────────────────────────────────────────────┼───────────┼───────────┤</text><text class="sample-kubernetes-r2" x="1268.8" y="410.4" textLength="12.2" clip-path="url(#sample-kubernetes-line-16)">
+</text><text class="sample-kubernetes-r5" x="0" y="434.8" textLength="12.2" clip-path="url(#sample-kubernetes-line-17)">│</text><text class="sample-kubernetes-r3" x="24.4" y="434.8" textLength="12.2" clip-path="url(#sample-kubernetes-line-17)">2</text><text class="sample-kubernetes-r5" x="48.8" y="434.8" textLength="12.2" clip-path="url(#sample-kubernetes-line-17)">│</text><text class="sample-kubernetes-r4" x="73.2" y="434.8" textLength="317.2" clip-path="url(#sample-kubernetes-line-17)">worker-745b85-vf4t8&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="sample-kubernetes-r5" x="402.6" y="434.8" textLength="12.2" clip-path="url(#sample-kubernetes-line-17)">│</text><text class="sample-kubernetes-r3" x="427" y="434.8" textLength="109.8" clip-path="url(#sample-kubernetes-line-17)">Context&#160;&#160;</text><text class="sample-kubernetes-r2" x="536.8" y="434.8" textLength="146.4" clip-path="url(#sample-kubernetes-line-17)">demo-cluster</text><text class="sample-kubernetes-r5" x="963.8" y="434.8" textLength="12.2" clip-path="url(#sample-kubernetes-line-17)">│</text><text class="sample-kubernetes-r4" x="988.2" y="434.8" textLength="109.8" clip-path="url(#sample-kubernetes-line-17)">&#160;Pending&#160;</text><text class="sample-kubernetes-r5" x="1110.2" y="434.8" textLength="12.2" clip-path="url(#sample-kubernetes-line-17)">│</text><text class="sample-kubernetes-r4" x="1134.6" y="434.8" textLength="109.8" clip-path="url(#sample-kubernetes-line-17)">&#160;unknown&#160;</text><text class="sample-kubernetes-r5" x="1256.6" y="434.8" textLength="12.2" clip-path="url(#sample-kubernetes-line-17)">│</text><text class="sample-kubernetes-r2" x="1268.8" y="434.8" textLength="12.2" clip-path="url(#sample-kubernetes-line-17)">
+</text><text class="sample-kubernetes-r5" x="0" y="459.2" textLength="12.2" clip-path="url(#sample-kubernetes-line-18)">│</text><text class="sample-kubernetes-r5" x="48.8" y="459.2" textLength="12.2" clip-path="url(#sample-kubernetes-line-18)">│</text><text class="sample-kubernetes-r5" x="402.6" y="459.2" textLength="12.2" clip-path="url(#sample-kubernetes-line-18)">│</text><text class="sample-kubernetes-r3" x="427" y="459.2" textLength="134.2" clip-path="url(#sample-kubernetes-line-18)">Namespace&#160;&#160;</text><text class="sample-kubernetes-r2" x="561.2" y="459.2" textLength="36.6" clip-path="url(#sample-kubernetes-line-18)">dev</text><text class="sample-kubernetes-r5" x="963.8" y="459.2" textLength="12.2" clip-path="url(#sample-kubernetes-line-18)">│</text><text class="sample-kubernetes-r5" x="1110.2" y="459.2" textLength="12.2" clip-path="url(#sample-kubernetes-line-18)">│</text><text class="sample-kubernetes-r5" x="1256.6" y="459.2" textLength="12.2" clip-path="url(#sample-kubernetes-line-18)">│</text><text class="sample-kubernetes-r2" x="1268.8" y="459.2" textLength="12.2" clip-path="url(#sample-kubernetes-line-18)">
+</text><text class="sample-kubernetes-r5" x="0" y="483.6" textLength="12.2" clip-path="url(#sample-kubernetes-line-19)">│</text><text class="sample-kubernetes-r5" x="48.8" y="483.6" textLength="12.2" clip-path="url(#sample-kubernetes-line-19)">│</text><text class="sample-kubernetes-r5" x="402.6" y="483.6" textLength="12.2" clip-path="url(#sample-kubernetes-line-19)">│</text><text class="sample-kubernetes-r3" x="427" y="483.6" textLength="97.6" clip-path="url(#sample-kubernetes-line-19)">Images&#160;&#160;</text><text class="sample-kubernetes-r2" x="524.6" y="483.6" textLength="122" clip-path="url(#sample-kubernetes-line-19)">worker:dev</text><text class="sample-kubernetes-r5" x="963.8" y="483.6" textLength="12.2" clip-path="url(#sample-kubernetes-line-19)">│</text><text class="sample-kubernetes-r5" x="1110.2" y="483.6" textLength="12.2" clip-path="url(#sample-kubernetes-line-19)">│</text><text class="sample-kubernetes-r5" x="1256.6" y="483.6" textLength="12.2" clip-path="url(#sample-kubernetes-line-19)">│</text><text class="sample-kubernetes-r2" x="1268.8" y="483.6" textLength="12.2" clip-path="url(#sample-kubernetes-line-19)">
+</text><text class="sample-kubernetes-r5" x="0" y="508" textLength="1268.8" clip-path="url(#sample-kubernetes-line-20)">╰───┴────────────────────────────┴─────────────────────────────────────────────┴───────────┴───────────╯</text><text class="sample-kubernetes-r2" x="1268.8" y="508" textLength="12.2" clip-path="url(#sample-kubernetes-line-20)">
+</text><text class="sample-kubernetes-r2" x="1268.8" y="532.4" textLength="12.2" clip-path="url(#sample-kubernetes-line-21)">
+</text><text class="sample-kubernetes-r1" x="0" y="556.8" textLength="61" clip-path="url(#sample-kubernetes-line-22)">ref&gt;&#160;</text><text class="sample-kubernetes-r2" x="1268.8" y="556.8" textLength="12.2" clip-path="url(#sample-kubernetes-line-22)">
+</text>
+    </g>
+    </g>
+</svg>

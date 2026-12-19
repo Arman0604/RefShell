@@ -1,0 +1,27 @@
+/.venv*/
+/.cache/
+/build/
+/dist/
+*.egg-info/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage*
+htmlcov/
+.env
+.env.*
+*.sqlite*
+*.db
+*.log
+.DS_Store
+Thumbs.db
+# Internal project documentation
+/AGENTS.md
+/IMPLEMENTATION_PLAN.md
+/RefShell_Phase_11.md
+
+# Package distribution folders
+/dist-publish/
+/dist-release-*/

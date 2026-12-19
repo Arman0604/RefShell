@@ -1,0 +1,21 @@
+services:
+  backend:
+    image: node:22-alpine
+    profiles: [declarations]
+    depends_on: [database, redis]
+  database:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_PASSWORD: ${REFSHELL_DEMO_PASSWORD:?choose a temporary password}
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "postgres"]
+      interval: 3s
+      timeout: 2s
+      retries: 10
+  redis:
+    image: redis:7-alpine
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 3s
+      timeout: 2s
+      retries: 10

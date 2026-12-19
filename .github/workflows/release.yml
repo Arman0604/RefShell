@@ -1,0 +1,73 @@
+name: Reviewed RefShell release
+on:
+  workflow_dispatch:
+    inputs:
+      destination:
+        description: Select an index only after configuring its protected environment
+        required: true
+        type: choice
+        default: verify
+        options: [verify, testpypi, pypi]
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    uses: ./.github/workflows/ci.yml
+  build:
+    needs: checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405
+        with:
+          python-version: "3.12"
+      - name: Validate release tag
+        if: inputs.destination != 'verify'
+        run: |
+          python - <<'PY'
+          import os, tomllib
+          version = tomllib.load(open("pyproject.toml", "rb"))["project"]["version"]
+          if os.environ["GITHUB_REF"] != "refs/tags/v" + version:
+              raise SystemExit("Select the protected version tag.")
+          PY
+      - name: Audit, build and verify both archives
+        run: |
+          python -m pip install --upgrade 'pip>=26.2'
+          python -m pip install -c constraints-dev.txt -c constraints-ai.txt -e '.[dev,ai,track,aws]'
+          python -m venv .venv-release
+          .venv-release/bin/python -m pip install bandit pip-audit twine
+          .venv-release/bin/bandit -r src/refshell -ll
+          .venv-release/bin/pip-audit --skip-editable --path "$(python -c 'import sysconfig; print(sysconfig.get_path("purelib"))')"
+          python -m build --no-isolation
+          .venv-release/bin/python -m twine check --strict dist/*
+          python tools/check_dist.py dist
+          python tools/verify_install.py dist
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        with:
+          name: verified-dists
+          path: dist/
+          if-no-files-found: error
+          retention-days: 7
+  publish:
+    needs: build
+    if: >-
+      github.ref_type == 'tag' && github.ref_protected &&
+      (inputs.destination == 'testpypi' || inputs.destination == 'pypi')
+    runs-on: ubuntu-latest
+    environment: ${{ inputs.destination }}
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c
+        with:
+          name: verified-dists
+          path: dist/
+      - uses: pypa/gh-action-pypi-publish@dc37677b2e1c63e2034f94d8a5b11f265b73ba33
+        with:
+          repository-url: ${{ inputs.destination == 'testpypi' && 'https://test.pypi.org/legacy/' || 'https://upload.pypi.org/legacy/' }}
+          attestations: true

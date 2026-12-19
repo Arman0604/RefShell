@@ -1,0 +1,12 @@
+{
+  "name": "refshell-merge-demo",
+  "private": true,
+  "scripts": {
+    "test": "node --test database.test.cjs",
+    "build": "node --check database.test.cjs"
+  },
+  "refshell": {
+    "test": {"requires": ["postgres-db"]},
+    "build": {"requires": []}
+  }
+}

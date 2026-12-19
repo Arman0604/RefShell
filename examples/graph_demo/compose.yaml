@@ -1,0 +1,25 @@
+services:
+  web:
+    image: node:22-alpine
+    profiles: [declarations]
+    depends_on: [backend]
+  backend:
+    image: node:22-alpine
+    profiles: [declarations]
+    depends_on:
+      database:
+        condition: service_started
+      redis:
+        condition: service_started
+    configs: [settings]
+  database:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_PASSWORD: ${REFSHELL_DEMO_PASSWORD}
+    ports: ["127.0.0.1:15432:5432"]
+  redis:
+    image: redis:7-alpine
+    ports: ["127.0.0.1:16379:6379"]
+configs:
+  settings:
+    file: ./config.json

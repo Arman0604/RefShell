@@ -1,0 +1,5 @@
+{
+  "name": "refshell-graph-demo",
+  "private": true,
+  "main": "backend.js"
+}
